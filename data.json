@@ -81,6 +81,86 @@
     "summary": "Tencent의 새 이미지 모델 소개.",
     "apply": "중국 이미지 모델의 가격·성능 경쟁이라는 흐름.",
     "url": "https://facebook.com/groups/ac.lab/permalink/2401741890680038/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "Muse Glimmer 1.5 로컬 모델",
+    "summary": "30B 멀티모달 오픈웨이트 모델에 4비트 양자화, 100만 토큰 문맥, 로컬 추론 엔진을 함께 공개했다는 한국어 소개 글.",
+    "apply": "로컬 AI 후보지만 GTX 980 4GB로는 크기부터 확인 필요. '소비자용 GPU 한 장' 주장을 하드웨어 기준으로 검증할 거리.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1476821457393160/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "INTELLECT-4, 스스로 압축하는 에이전트 모델",
+    "summary": "284B MoE 오픈웨이트 모델이 코드로 도구를 부르고 컨텍스트를 스스로 압축해 긴 작업을 잇는다는 소개 글.",
+    "apply": "Hermes 압축 루프와 정반대 설계 참고. 압축이 다음에 필요한 파일을 지우지 않게 하는 방식이 핵심.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1476837117391594/"
+   },
+   {
+    "track": "connect",
+    "group": "AI Trenz",
+    "title": "EmbeddingGemma for Biomedicine",
+    "summary": "흉부 X선, 병리 이미지, 임상 노트, 단일세포 발현을 하나의 임베딩 공간에 담아 로컬에서 검색·분류한다는 소개 글.",
+    "apply": "온새미로 자료 창고와 논문 검색을 로컬 임베딩으로 묶는 방향. 마이크로바이옴 자료에도 같은 구조를 검토 가능.",
+    "url": "https://facebook.com/groups/aitrenz/permalink/1483659847263352/"
+   },
+   {
+    "track": "connect",
+    "group": "AI Korea (Deep Learning)",
+    "title": "Loupist 로컬 우선 리서치 앱",
+    "summary": "구독 중인 CLI 에이전트를 연결해 사실과 수치를 기억 구조에 쌓는 로컬 우선 투자 리서치 앱 소개.",
+    "apply": "gbrain과 비교할 지점. 에이전트 기억을 앱 안에 구조화하는 방식은 자료 정리에도 참고 가능.",
+    "url": "https://facebook.com/groups/AIKoreaOpen/permalink/30018941984379859/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "코딩 에이전트 테스트 전략",
+    "summary": "에이전트 성능은 스스로 결과를 검증할 수단을 줄 때 오른다는 내용으로, 단위 테스트부터 E2E와 형식 명세까지 나눈 정리 글.",
+    "apply": "다중 AI 협업과 브리핑 빌드에 작성자·검토자 외에 기계 검증 단계를 붙이는 근거.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1476471894094783/"
+   },
+   {
+    "track": "connect",
+    "group": "Claude Ai Community",
+    "title": "설명 없는 계정 차단 주장과 백업 경고",
+    "summary": "유료 계정이 설명 없이 차단됐다는 회원 주장과, 프롬프트와 데이터를 백업하고 한 플랫폼에만 의존하지 말라는 경고.",
+    "apply": "gbrain 백업이 아직 미결정인 상태와 직결. 원본을 로컬에 두고 여러 AI로 분산 유지할 이유.",
+    "url": "https://facebook.com/groups/claudeaicommunity/permalink/1474180854749077/"
+   },
+   {
+    "track": "connect",
+    "group": "Muse Unlocked",
+    "title": "열차 취소 때 Muse가 찾은 대체 노선",
+    "summary": "복귀 열차가 취소됐을 때 보유 티켓 조건까지 고려해 다른 운행편을 제안받았다는 사용 사례.",
+    "apply": "시드니 대중교통 출퇴근에서 운행 취소 시 대체 노선 확인을 Muse에 맡기는 방식.",
+    "url": "https://facebook.com/groups/1085689667580133/permalink/1154903927325373/"
+   },
+   {
+    "track": "strange",
+    "group": "AI Trenz",
+    "title": "Inkling Interaction 실시간 음성·영상 모델",
+    "summary": "듣고 말하고 보는 동안 도구 호출과 백그라운드 작업을 갈래로 나눠 병렬 실행한다는 모델 소개 글.",
+    "apply": "새로움은 대화와 작업이 한 줄로 이어지지 않고 갈래로 나뉘는 인터페이스라는 점.",
+    "url": "https://facebook.com/groups/aitrenz/permalink/1483771023918901/"
+   },
+   {
+    "track": "strange",
+    "group": "Muse AI Creators Hub",
+    "title": "Muse Charm용 게임 모음 CharmedApps",
+    "summary": "Muse Charm용 게임 여섯 개를 한 런처에 모아 다른 소유자들에게 피드백을 받는 사례.",
+    "apply": "새로움은 개인 에이전트용 작은 앱을 묶어 배포하는 생태계가 생기고 있다는 점.",
+    "url": "https://facebook.com/groups/1405061855115728/permalink/1479058171049429/"
+   },
+   {
+    "track": "strange",
+    "group": "Claude Ai Community",
+    "title": "AI가 사무직을 가져가면 누가 사나",
+    "summary": "AI가 사무직의 큰 몫을 대체하면 소비자는 누가 되느냐는 토론 글.",
+    "apply": "새로움은 자동화를 공급 쪽이 아니라 수요와 소비 쪽에서 보는 틀이라는 점.",
+    "url": "https://facebook.com/groups/claudeaicommunity/permalink/1474755691358260/"
    }
   ]
  }
