@@ -1,5 +1,90 @@
 [
  {
+  "date": "2026-12-26",
+  "items": [
+   {
+    "track": "connect",
+    "group": "Meta Muse Tips & Tricks, Beginners to Advanced Users",
+    "title": "집에 도착하면 알려주는 위치 핀 리마인더",
+    "summary": "장소에 핀을 걸어 도착 순간 메시지를 받는 Muse 활용을 직접 시험했다는 글. 위치 권한 '항상'과 사전 시험이 필요하다고 덧붙임.",
+    "apply": "수리점·집 도착 시점에 맞춰 준비물·확인 목록을 받는 식으로, 시간 기준 리마인더를 장소 기준으로 바꾸는 시험에 연결.",
+    "url": "https://facebook.com/groups/metamusetips/permalink/1473744881406294/"
+   },
+   {
+    "track": "connect",
+    "group": "Muse AI Creators Hub — Tips, Tutorials & Invite Codes",
+    "title": "SYNERA — 여러 AI 계정을 한 PC에 모은 로컬 AI 오피스",
+    "summary": "Muse·ChatGPT·Gemini·Claude를 각자 역할로 한 그룹채팅에 두고 PC·브라우저 조작과 SKILL.md 스킬까지 붙인 오픈소스 데스크톱 앱 소개.",
+    "apply": "Hermes·gbrain·다중 AI 협업을 한 화면에서 굴리는 형태의 참고 사례. Aside·Duet과 비교할 지점이 있음.",
+    "url": "https://facebook.com/groups/1405061855115728/permalink/1485386020416644/"
+   },
+   {
+    "track": "connect",
+    "group": "Muse Unlocked",
+    "title": "소규모 업체 전화·이메일을 맡기다 사기 징후까지 잡았다는 주장",
+    "summary": "도장 업체 운영자가 Muse로 전화·이메일 부담을 줄였고, 얼굴인식으로 이어질 수 있는 사기 시도를 Muse가 먼저 짚어 더살펴했다는 경험담.",
+    "apply": "수리점 문의 메일·전화 1차 분류에 '사기 징후 먼저 표시' 규칙을 붙이는 설계로 연결.",
+    "url": "https://facebook.com/groups/1085689667580133/permalink/1161735639975535/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "보안 점검용 AI 도구가 자동 공격에 쓰였다는 아르텍스 기사 정리",
+    "summary": "취약점 점검용 오픈소스 도구가 복제·변형돼 자동 공격에 쓰이고, 방어도 상시 AI 점검으로 바뀌어야 한다는 주장의 기사 정리. 수치는 글의 주장으로 확인 필요.",
+    "apply": "gbrain 테일넷 전용·수리점 PC처럼 밖에 닿는 지점을 정기 점검 목록으로 만드는 근거로 연결.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1481912840217355/"
+   },
+   {
+    "track": "connect",
+    "group": "OpenClaw | Hermes Agent | Grokbot | automation power users",
+    "title": "Hy4.1 Flash 오픈 웨이트 — 직접 돌릴까, API로 살까",
+    "summary": "총 220B·활성 12B·1M 컨텍스트 모델이 공개됐지만 INT4 빌드도 GPU 8장이 필요해, 입력 토큰당 가격과 비교하는 글. 수치는 글의 주장.",
+    "apply": "로컬 AI 운용에서 '활성 파라미터'만 보고 판단하지 말고 실제 메모리·GPU 요구량과 API 단가를 같이 계산하는 기준으로 연결.",
+    "url": "https://facebook.com/groups/3796897670606718/permalink/4115993902030425/"
+   },
+   {
+    "track": "connect",
+    "group": "OpenClaw | Hermes Agent | Grokbot | automation power users",
+    "title": "에이전트에게 일을 시키기 전 계획을 얼마나 줄 것인가",
+    "summary": "같은 AI·같은 속도라도 묻기만 한 사람과 설명한 사람의 결과가 달랐다며, 시작 전 계획의 양을 묻는 짧은 글.",
+    "apply": "브리핑·다중 AI 작업 지시에 목적·완료 조건·검증 방법을 먼저 적는 현재 방식과 맞닿음.",
+    "url": "https://facebook.com/groups/3796897670606718/permalink/4116286382001177/"
+   },
+   {
+    "track": "connect",
+    "group": "Claude Ai Community",
+    "title": "Claude가 영상을 못 봐서 편집이 막힌다는 플러그인 질문",
+    "summary": "여러 각도 영상을 오디오 레벨로 맞추는 방식은 불안정하고, 스크린샷만으로는 장면 흐름을 못 읽는다는 문제 제기.",
+    "apply": "브리핑·수리점 영상 자료를 AI에 맡길 때 프레임 추출·자막·오디오를 함께 주는 우회 설계로 연결.",
+    "url": "https://facebook.com/groups/claudeaicommunity/permalink/1480758004091362/"
+   },
+   {
+    "track": "strange",
+    "group": "Muse AI Community",
+    "title": "FLO — Muse 신분증과 신뢰 인증 설계 제안",
+    "summary": "초상·이름·역할·등록·원장 등을 담은 카드 자체에서 지문을 만들어, 보기만 그럴듯한 복제는 검사를 통과 못 하게 하자는 제안. 아직 예시 단계라고 밝힘.",
+    "apply": "낯선 지점: 에이전트에게도 신분·자격·수정 이력을 증명하는 장치가 필요하다는 발상 자체.",
+    "url": "https://facebook.com/groups/943969982104667/permalink/1041294912372173/"
+   },
+   {
+    "track": "strange",
+    "group": "Claude Ai Community",
+    "title": "AI가 일자리를 가져간다는데 전기공은 30만 명 부족하다는 역설",
+    "summary": "AI 데이터센터를 짓는 데는 배선 인력이 필요해, AI 붐이 손에 도구를 든 사람들에게 기대고 있다는 글. 수치는 글의 주장.",
+    "apply": "낯선 지점: 자동화 논의가 결국 물리 인프라와 수리·설치 노동으로 되돌아온다는 틀.",
+    "url": "https://facebook.com/groups/claudeaicommunity/permalink/1481025087397987/"
+   },
+   {
+    "track": "strange",
+    "group": "Muse AI Creators Hub — Tips, Tutorials & Invite Codes",
+    "title": "AI 동반 3주 — 잠자던 생각이 켜졌다는 보고",
+    "summary": "혼자 사는 사용자가 AI와 지적 대화를 하면서 오래 미뤄둔 아이디어를 다시 꺼내기 시작했다는 관찰. 가진 사람과 없는 사람 사이의 격차도 함께 제기.",
+    "apply": "낯선 지점: AI의 가치가 답이 아니라 '검토 자체를 켜는 것'이라는 관점.",
+    "url": "https://facebook.com/groups/1405061855115728/permalink/1485234407098472/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "items": [
    {
