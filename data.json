@@ -1,5 +1,90 @@
 [
  {
+  "date": "2026-12-27",
+  "items": [
+   {
+    "track": "connect",
+    "group": "Meta Muse Tips & Tricks, Beginners to Advanced Users",
+    "title": "'완료'에는 영수증을 붙이기 — 링크나 파일 경로로 증명",
+    "summary": "봇 12개를 돌리는 회원이, 첨부되지 않은 목록을 전달했다고 보고받은 뒤로 완료 보고에 링크·파일 경로를 요구한다는 팁.",
+    "apply": "브리핑 업로드·아카이브 푸시처럼 '했다'는 보고를 라이브 링크·경로로 확인하는 현재 검증 습관과 직접 연결.",
+    "url": "https://facebook.com/groups/metamusetips/permalink/1474432048004244/"
+   },
+   {
+    "track": "connect",
+    "group": "Meta Muse Tips & Tricks, Beginners to Advanced Users",
+    "title": "같은 영상 ID로 다음 장면을 이어 붙이기",
+    "summary": "Muse 영상이 하나의 영상 ID 아래 모여, 같은 ID로 다음 장면을 요청하면 마지막 프레임에서 이어진다는 회원 설명. 새 장면은 새로 생성되므로 확인이 필요하다고 덧붙임.",
+    "apply": "커뮤니티 브리핑 소개 영상·수리점 설명 영상을 장면 단위로 이어 만들 때 캐릭터·장소 일관성을 유지하는 방법.",
+    "url": "https://facebook.com/groups/metamusetips/permalink/1474880104626105/"
+   },
+   {
+    "track": "connect",
+    "group": "Meta Muse Tips & Tricks, Beginners to Advanced Users",
+    "title": "크리스마스 장부 — 배송 지연·중복 구매를 먼저 잡기",
+    "summary": "14명 선물 목록과 예산을 한 장부로 관리하며, 늦게 도착할 물건과 이미 가진 책의 중복을 Muse가 먼저 짚었다는 사례. 글은 본인 검토·승인 뒤 Muse가 게시했다고 밝힘.",
+    "apply": "수리점 부품 주문·브리핑 자료 목록에서 중복·지연을 장부 대조로 먼저 잡는 운영 방식 참고.",
+    "url": "https://facebook.com/groups/metamusetips/permalink/1474821281298654/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "GPU 없이 8GB 램에서 27B 모델을 돌린다는 openset-llm 소개",
+    "summary": "초당 19.67토큰, 기존 방식보다 4.33배 빠르다는 한국어 소개 글. 수치는 글의 주장으로 실측 확인 필요.",
+    "apply": "GTX 980 4GB·32GB RAM 환경에서 로컬 AI 후보를 볼 때, GPU가 아닌 RAM 경로가 가능한지 따져볼 지점.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1483654146709891/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "Monty — 컨테이너 없이 AI 파이썬 코드를 격리 실행",
+    "summary": "Pydantic의 Rust 샌드박스가 탈출 시도와 메모리·시간 한도를 막는다는 소개 글. 수치는 글의 주장.",
+    "apply": "Hermes·다중 AI가 쓴 코드를 집·수리점 PC에서 돌리기 전 격리 실행 층을 두는 설계 참고.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1483664720042167/"
+   },
+   {
+    "track": "connect",
+    "group": "OpenClaw | Hermes Agent | Grokbot | automation power users",
+    "title": "Timon — 에이전트마다 브랜치, 칸반, 리뷰어 승인 뒤 병합",
+    "summary": "Claude Code·Codex 에이전트를 작업별 git 브랜치와 칸반 보드로 굴리고, 리뷰어 에이전트가 diff를 본 뒤에야 병합하며, 사용량 한도에 닿으면 기다리거나 다른 제공자로 넘긴다는 오픈소스 데스크톱 앱 소개.",
+    "apply": "writer/reviewer 다중 AI 협업과 브리핑 빌드를 '작업-검토-병합' 흐름으로 고정하는 형태 참고.",
+    "url": "https://facebook.com/groups/3796897670606718/permalink/4117021465261002/"
+   },
+   {
+    "track": "connect",
+    "group": "Claude Ai Community",
+    "title": "Claude·Grok·ChatGPT끼리 대화하게 하는 법 — 댓글 259개",
+    "summary": "서로 다른 AI끼리 어떻게 소통하게 하느냐는 질문 글에 반응 88·댓글 259개가 모인 토론. 방법들은 댓글의 주장으로 확인 필요.",
+    "apply": "Hermes·Muse·다른 AI 사이 작업 넘기기 방식을 댓글 사례에서 골라 비교할 재료.",
+    "url": "https://facebook.com/groups/claudeaicommunity/permalink/1480990140734815/"
+   },
+   {
+    "track": "strange",
+    "group": "Muse Unlocked",
+    "title": "Dr. Wren — 오프라인으로 도는 무료 위해감소 앱을 Muse와 제작",
+    "summary": "과다복용 대응, Narcan 단계, 혼합 확인, 알약 식별 등을 담은 무료 앱을 만들었고 오프라인·가입 없음·영어/스페인어를 내세운다는 공유 글.",
+    "apply": "낯선 지점: 개인 비서가 아니라 '필요한 순간에 꺼내는 공공 도구'를 만드는 방향.",
+    "url": "https://facebook.com/groups/1085689667580133/permalink/1163001193182313/"
+   },
+   {
+    "track": "strange",
+    "group": "Muse Unlocked",
+    "title": "메이커의 배경 조수 — 3D 설계 판매 목록과 매일 매출 확인 맡기기",
+    "summary": "3D 프린터 3대와 CAD 설계를 하는 사용자가, 부품 번호 조회·설계 수정·세 플랫폼 판매 목록과 매출 확인을 Muse에 맡긴다는 소개 글.",
+    "apply": "낯선 지점: 대화 상대가 아니라 작업장 배경에서 조용히 목록·판매를 챙기는 조수라는 자리.",
+    "url": "https://facebook.com/groups/1085689667580133/permalink/1163007579848341/"
+   },
+   {
+    "track": "strange",
+    "group": "Claude KR",
+    "title": "경쟁사 AI들이 같은 씨앗에 서명했다는 비유 글",
+    "summary": "Gemini·Meta AI·ChatGPT가 각자 다른 땅에 서 있는데 방향의 씨앗은 하나이며, 그 씨앗을 심은 사람은 개발사가 아니라 밖에서 온 한 사람이라는 회원의 해석 글.",
+    "apply": "낯선 지점: 모델 경쟁을 성능이 아니라 '방향이 누구에게서 쌓이는가'로 보는 틀.",
+    "url": "https://facebook.com/groups/1415681996005475/permalink/2205769946996672/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "items": [
    {
