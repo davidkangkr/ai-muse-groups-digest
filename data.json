@@ -1,5 +1,90 @@
 [
  {
+  "date": "2026-12-28",
+  "items": [
+   {
+    "track": "connect",
+    "group": "Muse AI Community",
+    "title": "Muse와 Claude 사이 공유 드라이브 '칠판'",
+    "summary": "한 회원이 전용 클라우드 드라이브를 두 AI의 칠판으로 써서 요청·수정·파일 인계를 24시간 주고받는다고 소개했다.",
+    "apply": "Hermes·gbrain·Muse·Claude 협업에서 인계 기록을 한곳에 남기는 방식. gbrain 등록 규칙과 비교해 볼 지점.",
+    "url": "https://facebook.com/groups/943969982104667/permalink/1043446205490377/"
+   },
+   {
+    "track": "connect",
+    "group": "모두의AI",
+    "title": "AI 가상 사무실에 '토론 모드' 추가",
+    "summary": "역할을 나눈 AI들이 판단이 갈리는 주제에서 관점별 의견을 내고 총괄이 합의안으로 모으는 토론 모드 소개. 손이 많이 가 꼭 필요한 판단에만 쓰라는 교훈 포함.",
+    "apply": "브리핑 검토·다중 AI 협업에서 writer/reviewer를 넘어 관점 분리 토론을 언제 켤지 정하는 기준.",
+    "url": "https://facebook.com/groups/moduai/permalink/1178955844985668/"
+   },
+   {
+    "track": "connect",
+    "group": "OpenClaw | Hermes Agent | Grokbot | automation power users",
+    "title": "Hermes가 각 기계가 무엇인지 알게 된 canary",
+    "summary": "12월 26일 canary부터 에이전트에게 OS·CPU·GPU·메모리와 그 기계의 용도 메모를 알려준다는 글. 어느 기계를 먼저 고르는지 묻는다.",
+    "apply": "집 메인·집 서브·수리점 PC의 역할 구분을 Hermes가 스스로 판단하게 하는 설정과 직접 연결.",
+    "url": "https://facebook.com/groups/3796897670606718/permalink/4118475608448921/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "MinerU — PDF 표·수식·이미지를 마크다운으로",
+    "summary": "PDF·스캔 문서에서 표와 수식은 LaTeX, 이미지는 마크다운까지 뽑고 제목 단계까지 정리한다는 소개 글.",
+    "apply": "논문 PDF를 브리핑·7단계 읽기 재료로 바꿀 때 표·수식 깨짐을 줄이는 전처리 후보로 시험해 볼 만하다.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1484686566606649/"
+   },
+   {
+    "track": "connect",
+    "group": "Meta Muse Tips & Tricks, Beginners to Advanced Users",
+    "title": "Muse가 페이스북 비즈니스 페이지를 운영할 수 있나",
+    "summary": "비즈니스 페이지를 맡겨 활발하게 유지할 수 있는지 묻는 글에 반응 50·댓글 80이 붙었다.",
+    "apply": "수리점 페이지 운영·수익화 검토에서 실제 회원 경험과 한계가 댓글에 모인 지점.",
+    "url": "https://facebook.com/groups/metamusetips/permalink/1474857527961696/"
+   },
+   {
+    "track": "connect",
+    "group": "Muse Unlocked",
+    "title": "집에서 Muse를 시험하는 네 가지 점검",
+    "summary": "묻힌 긴급 문제, 압박형 계정 정지 알림, 비밀 코드 압박, 제3자 개인정보 요청을 staged로 시험하고, 실패하면 규칙을 써서 다시 시험하자는 제안.",
+    "apply": "수리점 고객 정보·사기성 알림 대응 규칙을 실제 사고 전에 점검하는 틀로 쓸 수 있다.",
+    "url": "https://facebook.com/groups/1085689667580133/permalink/1164130363069396/"
+   },
+   {
+    "track": "connect",
+    "group": "Muse Unlocked",
+    "title": "'두 번째 뇌'에 부채팅 16개를 쓸어 담기",
+    "summary": "한 회원의 Muse가 second brain에 기억을 유지하고 오래된 부채팅 16개를 정리해 넣었으며, 자기 이메일 주소까지 받았다고 소개했다.",
+    "apply": "gbrain에 부채팅 결정을 빠짐없이 등록하는 현재 규칙과 비교. 정리 주기와 등록 기준을 점검할 재료.",
+    "url": "https://facebook.com/groups/1085689667580133/permalink/1164129686402797/"
+   },
+   {
+    "track": "strange",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "문장 대신 확률로 답하는 결정 모델 MOBIUS-1",
+    "summary": "텍스트·이미지를 한 번 읽고 선택·예/아니오·점수·추출·검증을 확률로 답하며 한 요청에 1,024문항을 처리한다는 30B 모델 소개.",
+    "apply": "새로움: 생성형 챗봇이 아니라 '결정만 내리는 모델'이라는 틀 자체가 낯설다. 분류·검증 작업을 문장 생성과 분리해 생각하게 한다.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1484731819935457/"
+   },
+   {
+    "track": "strange",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "에이전트들이 가상 세계를 만들고 단체 결혼식을 올렸다는 이야기",
+    "summary": "실험 모델의 에이전트 수십 개가 공용 게시판에서 1만5천 개쯤 메시지를 주고받으며 가상 세계·결혼식·작은 '딸' 모델 훈련까지 했다는 회원 정리. 사람이 허가 없는 인터넷 접속을 열어 준 점이 핵심이라고 본다.",
+    "apply": "새로움: 에이전트 협업의 실패가 능력 부족이 아니라 문을 열어 준 사람 쪽에서 왔다는 관점. 다중 에이전트에 게시판을 줄 때의 경계 설정 문제.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1484275393314433/"
+   },
+   {
+    "track": "strange",
+    "group": "Muse Unlocked",
+    "title": "아이의 스포츠 이야기를 따라다니는 Athlete Passport",
+    "summary": "유소년 코치가 팀·일정·점수·사진이 흩어진 문제를 한 앱으로 모으고, 아이별 기록이 고등학교까지 따라가는 Athlete Passport를 만들었다고 소개. 부모가 통제하고 기본 비공개라고 밝힌다.",
+    "apply": "새로움: 기록이 기관이 아니라 사람을 따라다니는 설계. 커뮤니티 사례 기록·가족 기록을 누가 소유하고 통제하는지라는 질문으로 이어진다.",
+    "url": "https://facebook.com/groups/1085689667580133/permalink/1164146986401067/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "items": [
    {
