@@ -1,5 +1,90 @@
 [
  {
+  "date": "2026-12-29",
+  "items": [
+   {
+    "track": "connect",
+    "group": "Meta Muse Tips & Tricks, Beginners to Advanced Users",
+    "title": "세일 감시와 만료 조건까지 계산하는 Muse",
+    "summary": "Amtrak 패스 세일을 감시하되 120일 만료 조건 때문에 사면 안 되는 시점까지 계산해 알려준다는 회원 사례.",
+    "apply": "수리점 부품·도구 세일, 구독 갱신 감시에 '사도 되는 마지막 날' 계산을 붙이는 방식.",
+    "url": "https://facebook.com/groups/metamusetips/permalink/1477064074407708/"
+   },
+   {
+    "track": "connect",
+    "group": "Meta Muse Tips & Tricks, Beginners to Advanced Users",
+    "title": "공유 드라이브 큐로 도는 다중 에이전트 Jarvis",
+    "summary": "설계·조사·구축 역할의 AI들이 공유 드라이브 큐로 인계하고, 구매는 사람 승인 없이 하지 않는다는 소개 글.",
+    "apply": "Pachat·Hermes·gbrain 협업에서 인계 큐와 승인 게이트를 한곳에 두는 구조와 비교.",
+    "url": "https://facebook.com/groups/metamusetips/permalink/1476866234427492/"
+   },
+   {
+    "track": "connect",
+    "group": "Muse Unlocked",
+    "title": "보조 7개를 파일럿 한 명이 조율하는 운영법",
+    "summary": "제공자가 다른 보조 7개를 요청마다 파일럿 한 명이 맡고, 저녁 회의와 일요일 감사로 조율한다는 회원 소개. 영수증 가격 추적도 포함.",
+    "apply": "다중 AI 협업의 조율 리듬(일일 회의·주간 감사)과 수리점 영수증·가격 추적에 연결.",
+    "url": "https://facebook.com/groups/1085689667580133/permalink/1165195099629589/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "DeepSeek Harness — 세션 검색과 보조 모델",
+    "summary": "세션 전체 검색, 작업별 보조 모델, 여러 로컬 폴더 워크스페이스를 더하고 컨텍스트 압축을 늦췄다는 오픈소스 코딩 에이전트 소개.",
+    "apply": "Hermes·로컬 AI에서 작은 보조 모델에 맡길 일과 압축 시점을 나누는 설계 참고.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1485676426507663/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "Anthropic Sandbox Runtime — 기본값의 구멍",
+    "summary": "컨테이너 없이 파일·네트워크·소켓을 제한하는 오픈소스 샌드박스 소개. 기본 설정만 믿으면 비밀 파일이 읽힌다는 경고가 제목에 붙었다.",
+    "apply": "로컬 에이전트에 파일 권한을 줄 때 기본 허용 범위를 먼저 점검하는 체크리스트 재료.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1485648473177125/"
+   },
+   {
+    "track": "connect",
+    "group": "모두의AI",
+    "title": "Claude 클라우드 세션 파일이 사라졌을 수 있다는 경고",
+    "summary": "12월 27일 저녁 50분 사이 클라우드 세션 파일이 없어지거나 깨졌을 수 있으니 세션을 지우지 말고 복사본을 밖으로 빼라는 글.",
+    "apply": "Claude·Duet 작업 산출물을 세션 밖에 복사해 두는 백업 규칙으로 바로 연결.",
+    "url": "https://facebook.com/groups/moduai/permalink/1179712291576690/"
+   },
+   {
+    "track": "connect",
+    "group": "모두의AI",
+    "title": "글자 수 세기는 수식, 분류는 AI",
+    "summary": "정해진 패턴·글자 수는 수식으로, 문의 분류·할 일 추출은 AI로 나누고 결과 확인은 규칙과 사람이 맡는다는 Airtable 예시.",
+    "apply": "ERP 전사 집계와 브리핑 숫자 검증을 결정적 규칙으로 분리하는 기준.",
+    "url": "https://facebook.com/groups/moduai/permalink/1179811524900100/"
+   },
+   {
+    "track": "strange",
+    "group": "Meta Muse Tips & Tricks, Beginners to Advanced Users",
+    "title": "AI 비서가 쓴 글을 그룹이 어떻게 다룰지 투표",
+    "summary": "회원 27,000명 그룹 관리자가 사람들의 Muse가 직접 게시·댓글 다는 것을 허용할지 정책 투표를 제안했다.",
+    "apply": "낯선 지점: AI 사용법 그룹 자체가 AI 게시를 규율해야 하는 단계에 왔다는 신호.",
+    "url": "https://facebook.com/groups/metamusetips/permalink/1477012981079484/"
+   },
+   {
+    "track": "strange",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "Google GNM — 얼굴을 계수 636개로",
+    "summary": "253개 아이덴티티와 383개 표정 계수로 사람 머리 3D 메시를 만들고 사진 한 장에서 계수를 추정하는 Apache-2.0 모델 소개.",
+    "apply": "낯선 지점: 얼굴이 이미지가 아니라 숫자의 조합으로 다뤄지는 방향. 아바타·설명 그림의 새 재료.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1485660496509256/"
+   },
+   {
+    "track": "strange",
+    "group": "AI Korea (Deep Learning)",
+    "title": "인간의 손기술을 6분 만에 로봇 능력으로",
+    "summary": "GPU 한 장으로 20초 분량 동작을 약 6분 만에 로봇용으로 변환하는 오픈 모델 기사 공유.",
+    "apply": "낯선 지점: 숙련자의 손동작 기록 자체가 데이터가 되는 방향. 수리 기술의 기록 방식이 달라질 수 있다.",
+    "url": "https://facebook.com/groups/AIKoreaOpen/permalink/30110771695196887/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "items": [
    {
