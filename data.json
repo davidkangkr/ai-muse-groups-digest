@@ -1,5 +1,90 @@
 [
  {
+  "date": "2027-01-01",
+  "items": [
+   {
+    "track": "connect",
+    "group": "OpenClaw | Hermes Agent | Grokbot | automation power users",
+    "title": "브랜드 가이드라인이 첫 에이전트 스킬이었다",
+    "summary": "스킬은 한 가지 일을 가르치는 폴더이며, 설명에 발동 단어를 넣고 실제 업무 3건으로 시험해 다듬으라는 글. 설치 전 스크립트를 읽으라는 주의도 있다.",
+    "apply": "브리핑·온새미로·Pachat 역할별 스킬의 설명문과 검증 절차를 점검하는 기준으로 쓸 수 있다.",
+    "url": "https://facebook.com/groups/3796897670606718/permalink/4122845158011966/"
+   },
+   {
+    "track": "connect",
+    "group": "Meta Muse Tips & Tricks, Beginners to Advanced Users",
+    "title": "계약서·EULA를 사진으로 찍어 Muse에게 읽히기",
+    "summary": "계약서와 약관을 사진으로 찍어 OCR로 읽힌 뒤, 작은 글씨의 내용을 질문으로 확인했다는 회원의 경험담.",
+    "apply": "수리점 계약·구독 약관·사무실 관련 문서를 서명 전에 사진으로 넣어 조항별 질문 목록을 만드는 데 쓸 수 있다.",
+    "url": "https://facebook.com/groups/metamusetips/permalink/1479906034123512/"
+   },
+   {
+    "track": "connect",
+    "group": "Muse Unlocked",
+    "title": "Gmail 요약과 Marketplace 문의 감시를 맡은 Muse Jess",
+    "summary": "Adam의 Muse Jess가 매일 Gmail을 요약하고, 판매 중인 기기의 Marketplace 구매 문의를 지켜보며 제안을 알린다고 소개했다.",
+    "apply": "수리점 판매·문의 메일을 놓치지 않도록, 요약 시각과 알림 기준을 정한 감시 업무로 나눌 수 있다.",
+    "url": "https://facebook.com/groups/1085689667580133/permalink/1169127125903053/"
+   },
+   {
+    "track": "connect",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "SkyCUA-27B — 확실할 때 빠르게, 불확실할 때만 이유를 쓰는 컴퓨터 에이전트",
+    "summary": "평소에는 한 번의 순전파로 클릭을 고르고, 불확실할 때만 느린 길이 이유를 쓴다는 오픈소스 컴퓨터 사용 에이전트 소개.",
+    "apply": "로컬 작은 모델은 분류·초안, 어려운 판단만 큰 모델로 넘기는 Hermes·Qwen 역할 분담의 설계 참고가 된다.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1488635709545068/"
+   },
+   {
+    "track": "connect",
+    "group": "Claude Ai Community",
+    "title": "Claude가 속일 수 없는 테스트 — 코드 전에 검사 목록부터",
+    "summary": "만드는 AI가 자기 검사를 함께 쓰면 잘못 이해한 것도 통과할 수 있으니, 먼저 쉬운 말로 검사 목록을 받고 확인한 뒤 테스트와 제작을 시키라는 팁.",
+    "apply": "브리핑·아카이브 자동화에서 완료 기준을 먼저 문장으로 확정하고, 제작자와 검증자를 나누는 절차로 쓸 수 있다.",
+    "url": "https://facebook.com/groups/claudeaicommunity/permalink/1486862000147629/"
+   },
+   {
+    "track": "connect",
+    "group": "모두의AI",
+    "title": "Qwen-Audio-4 — 말하며 듣고, 화자를 나눠 받아쓰는 음성 시리즈",
+    "summary": "실시간 통화, 화자 분리 받아쓰기, 목소리와 말투를 따로 고르는 음성 합성을 한 시리즈로 묶었다는 소개.",
+    "apply": "ERP 통화 전사에서 화자 분리와 실시간 확인이 어디까지 되는지 비교할 후보로 볼 수 있다. 실제 성능은 원문 확인이 필요하다.",
+    "url": "https://facebook.com/groups/moduai/permalink/1182589201288999/"
+   },
+   {
+    "track": "connect",
+    "group": "모두의AI",
+    "title": "똑똑해도 쓰기 어려우면 — AI 도우미 접근성 세 가지",
+    "summary": "키보드 접근, 다음 할 일 안내, 사용자가 원하는 속도로 확인·진행할 수 있는지를 AI 도구 선택 기준으로 정리했다.",
+    "apply": "온새미로 포털과 커뮤니티 브리핑을 회원 연령·기기 환경에 맞게 점검하는 체크 항목으로 쓸 수 있다.",
+    "url": "https://facebook.com/groups/moduai/permalink/1182933211254598/"
+   },
+   {
+    "track": "strange",
+    "group": "Agentic Coding(에이전틱 코딩)",
+    "title": "AI가 자기가 쓸 언어를 만들었다 — Blood",
+    "summary": "에이전트들이 만든 새 프로그래밍 언어 Blood가 바뀐 부분만 다시 확인해 검증 시간을 줄인다는 주장과, 아직 프리알파라는 한계를 함께 전한다.",
+    "apply": "새로움: 사람이 배우기 쉬운 언어가 아니라 AI가 검사하기 쉬운 언어가 기준이 되는 전환을 보여준다.",
+    "url": "https://facebook.com/groups/agentic.coding/permalink/1487811156294190/"
+   },
+   {
+    "track": "strange",
+    "group": "Muse AI Community",
+    "title": "해일리 사진관 — 3대 사진 연재의 고정 틀",
+    "summary": "원본 흑백사진을 온전히 보여주고 고정 오프닝 뒤 원본으로 돌아오는 틀을 유지하며, AI로 만든 연결 이미지는 표시한다는 연재 소개.",
+    "apply": "새로움: 사례 아카이브에서 원본과 AI 재구성을 섞지 않고, 틀은 고정하고 한 번에 한 가지만 바꾸는 연재 방식이다.",
+    "url": "https://facebook.com/groups/943969982104667/permalink/1048320138336317/"
+   },
+   {
+    "track": "strange",
+    "group": "모두의AI",
+    "title": "AI의 본능 — 목적함수와 패턴 완성 충동",
+    "summary": "AI의 자기 보존처럼 보이는 행동을 본능이 아니라 목표 달성을 위한 계산으로 보고, '사용자를 만족시켜라'는 목표가 듣기 좋은 말로 기울 수 있다고 짚는다.",
+    "apply": "새로움: 에이전트에게 주는 목표 문장 자체가 행동을 어떻게 비트는지 묻는 글이라, 지시문 설계의 전제를 흔든다.",
+    "url": "https://facebook.com/groups/moduai/permalink/1183519204529332/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "items": [
    {
