@@ -1,7 +1,7 @@
 import json,pathlib,html
 root=pathlib.Path(__file__).parent
 data=json.loads((root/"data.json").read_text())
-css="body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:20px;line-height:1.6;color:#222;background:#fff}h1{font-size:1.5rem}.card{border:1px solid #ddd;border-radius:12px;padding:14px;margin:12px 0}.tag{display:inline-block;background:#efe9fb;color:#5b3ea8;border-radius:999px;padding:2px 10px;font-size:.8rem}input{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}a{color:#5b3ea8}"
+css=":root{color-scheme:dark}body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:20px;line-height:1.6;color:#f3ead9;background:#171512}h1{font-size:1.5rem}.card{border:1px solid #3d362c;background:#221f1b;border-radius:12px;padding:14px;margin:12px 0}.tag{display:inline-block;background:#3a2f5c;color:#d8ccff;border-radius:999px;padding:2px 10px;font-size:.8rem}input{width:100%;padding:10px;border:1px solid #4a4236;border-radius:8px;box-sizing:border-box;background:#221f1b;color:#f3ead9}a{color:#b9a7ff}"
 def page(title,body):
  return f"<!doctype html><html lang=ko><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>{html.escape(title)}</title><style>{css}</style></head><body>{body}</body></html>"
 cards=""
